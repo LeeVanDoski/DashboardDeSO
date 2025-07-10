@@ -1,0 +1,13 @@
+=== Lista de processos ===
+PID: 1234, Nome: firefox, Status: ativo
+
+=== Uso de CPU Global ===
+CPU campo 0: 100
+CPU campo 1: 200
+CPU campo 2: 0
+CPU campo 3: 0
+CPU campo 4: 512
+CPU campo 5: 0
+CPU campo 6: -1
+CPU campo 7: -1
+Memória total: 16 GB

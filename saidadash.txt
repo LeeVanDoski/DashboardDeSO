@@ -1,0 +1,13 @@
+=== Lista de processos ===
+PID: , Nome: , Status: 
+
+=== Uso de CPU Global ===
+CPU campo 0: 271795505
+CPU campo 1: 0
+CPU campo 2: 0
+CPU campo 3: 0
+CPU campo 4: 512
+CPU campo 5: 0
+CPU campo 6: -1
+CPU campo 7: -1
+Memória total: 
